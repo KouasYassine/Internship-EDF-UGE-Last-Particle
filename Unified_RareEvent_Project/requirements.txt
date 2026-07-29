@@ -1,0 +1,12 @@
+numpy
+scipy
+pandas
+matplotlib
+jupyter
+nbformat
+nbclient
+# Optionnels :
+openturns
+otbenchmark
+jax
+jaxlib

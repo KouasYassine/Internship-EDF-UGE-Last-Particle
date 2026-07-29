@@ -1,0 +1,17 @@
+Validation du notebook unifié
+=============================
+
+- Notebook exécuté en mode rapide : oui
+- Nombre total de cellules : 136
+- Cellules de code : 65
+- Erreurs d'exécution : 0
+- Problèmes testés dans la matrice principale : 5
+- Noyaux comparés : 4
+- Réplications rapides par combinaison : 12
+- Paramètres principaux : N=80, T_mut=10
+- Étude Guyader complémentaire : N=100, 200, 500 ; pCN ; T_mut=20
+- Figures générées : 20
+- Section OTBenchmark native : incluse, mais non exécutée car les paquets ne sont pas présents dans l'environnement de validation
+- Annexes ASQUIOM et thermique : intégrées et désactivées par défaut
+
+Le fichier HTML permet de consulter les sorties sans relancer le notebook.
